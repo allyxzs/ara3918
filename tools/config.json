@@ -1,0 +1,33 @@
+{
+ "n": 3918,
+ "name": "Debt Diary",
+ "function": "financial diary of debt & negotiation with timeline, milestones and monthly retrospective",
+ "palette": "#fb7185",
+ "layout": "bench",
+ "port": 39180,
+ "defaults": [
+  48.0,
+  3.0,
+  4800.0,
+  4000.0
+ ],
+ "result": [
+  800.0,
+  266.67,
+  16.67,
+  16.0
+ ],
+ "inputs": [
+  "Diary entries",
+  "Months covered",
+  "Total money in",
+  "Total money out"
+ ],
+ "outputs": [
+  "Net over the period",
+  "Average net per month",
+  "Kept share of money in (%)",
+  "Entries per month"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"60\" cy=\"62\" r=\"44\" fill=\"none\" stroke=\"#fb7185\" stroke-width=\"8\"/><path d=\"M60 62 V34 M60 62 L82 74\" stroke=\"#fb7185\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M60 8 V18 M42 14 L48 22 M78 14 L72 22\" stroke=\"#fb7185\" stroke-width=\"6\" stroke-linecap=\"round\"/></svg>"
+}
